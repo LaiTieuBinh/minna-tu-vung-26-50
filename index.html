@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Từ vựng Minna no Nihongo 26–50</title>
+<meta name="claude:search" content="Bộ thẻ từ vựng và game nối từ tiếng Nhật Minna no Nihongo từ bài 26 đến bài 50 cho học sinh Việt Nam. Chọn bài trong menu, xem thẻ có kanji, âm Hán Việt, phát âm, hình minh họa, nghĩa và câu ví dụ, hoặc chơi game nối từ với hình. Giống flashcard và trò chơi nối cột học từ vựng.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f0eb,#0d1126);--card:light-dark(#ffffff,#181d3a);--ink:light-dark(#1b1e30,#eef0fa);--mute:light-dark(#6a6f86,#a7acc6);--line:light-dark(#e6e2da,#2a3156);--soft:light-dark(#faf8f4,#12172f);--indigo:#1f2a63;--red:#e2412f;--ok:#1f9d63;--jp:'Zen Maru Gothic','Noto Sans CJK JP',sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Be Vietnam Pro',system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--indigo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='2'%3E%3Cpath d='M0 30a30 30 0 0 1 60 0M10 30a20 20 0 0 1 40 0M20 30a10 10 0 0 1 20 0M-30 15a30 30 0 0 1 60 0M30 15a30 30 0 0 1 60 0'/%3E%3C/g%3E%3C/svg%3E") 0 0/60px 30px;color:#fff;padding:24px 14px 100px;text-align:center}
+.badge{display:inline-flex;align-items:center;gap:10px;background:#ffffff14;border:1px solid #ffffff2a;border-radius:99px;padding:6px 16px 6px 6px;font-size:14px;color:#d9ddf3}
+.badge b{font-family:var(--jp);font-weight:900;background:var(--red);color:#fff;border-radius:99px;padding:3px 12px;font-size:15px}
+header h1{margin:12px 0 0;font-size:clamp(28px,5.5vw,42px);line-height:1.08;font-weight:800}
+.row{display:flex;gap:8px;overflow-x:auto;max-width:980px;margin:16px auto 0;padding:4px 4px 8px;scrollbar-width:thin}
+.row>button{flex:none;min-height:44px;border:1px solid #ffffff30;background:#ffffff12;color:#fff;border-radius:12px;padding:6px 14px;font-weight:700}
+.row>button:hover{background:#ffffff26}
+.row>button.on{background:#fff;color:var(--indigo);border-color:#fff}
+.row>button:disabled{opacity:.35;cursor:default;background:transparent}
+.lessons>button{font-variant-numeric:tabular-nums}
+.mode{display:inline-flex;background:#00000033;border-radius:99px;padding:4px;margin-top:10px;gap:4px}
+.mode button{border:0;background:transparent;color:#d6dbf5;border-radius:99px;padding:8px 20px;min-height:44px;font-weight:700}
+.mode button.on{background:var(--red);color:#fff}
+.sub .wc{font-family:var(--jp)}
+.sub .fin::after{content:" ✓";color:#7be0ac}
+.sub .on.fin::after{color:var(--ok)}
+</style>
+<header>
+  <span class="badge"><b>みんなの日本語</b>Bài 26–50</span>
+  <h1 id="h1">Từ vựng Minna no Nihongo</h1>
+  <div class="row lessons" id="lessons" aria-label="Chọn bài"></div>
+  <div class="mode" role="tablist"><button id="mCard" class="on">Thẻ từ vựng</button><button id="mGame">Game nối từ</button></div>
+  <div class="row sub" id="sub"></div>
+</header>
+
+<style>
+main{margin-top:-80px;padding-bottom:48px}
+.msg{max-width:560px;margin:0 auto;background:var(--card);border-radius:26px;padding:40px 24px;text-align:center;color:var(--mute)}
+/* cards */
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;padding:0 14px 44px}
+.card{max-width:560px;margin:0 auto;background:var(--card);border-radius:30px;padding:26px;box-shadow:0 2px 0 #0000000a,0 24px 60px -20px #1f2a6359;display:grid;gap:22px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--red) 0 33%,#f2a33a 33% 66%,var(--indigo) 66%)}
+.top{display:flex;align-items:center;gap:16px}
+.word{flex:1}
+.kana{font-family:var(--jp);font-size:20px;color:var(--mute);font-weight:500;letter-spacing:.06em}
+.kanji{font-family:var(--jp);font-size:clamp(46px,13vw,68px);font-weight:900;line-height:1.05;margin:4px 0 12px;overflow-wrap:anywhere}
+.kanji.long{font-size:clamp(32px,8.5vw,46px)}
+.hv{display:inline-flex;border-radius:10px;overflow:hidden;font-size:14px;border:1.5px solid #e2412f55}
+.hv span{padding:4px 10px;color:var(--mute);background:var(--soft)}
+.hv b{padding:4px 12px;background:var(--red);color:#fff;letter-spacing:.04em}
+span.col{display:inline-block;margin:0 0 0 8px;font-family:var(--jp);font-weight:700;color:var(--mute);font-size:16px;vertical-align:middle}
+.hv.en{border-color:#2f6fd055}.hv.en b{background:#2f6fd0;letter-spacing:0}
+.spk{flex:none;width:68px;height:68px;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;position:relative;box-shadow:0 10px 22px -6px #e2412f99;transition:transform .15s}
+.spk:hover{transform:scale(1.05)}.spk:active{transform:scale(.94)}
+.spk svg{width:30px;height:30px}
+.spk.play::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid var(--red);animation:ring 1s ease-out infinite}
+@keyframes ring{from{opacity:.8;transform:scale(.9)}to{opacity:0;transform:scale(1.25)}}
+.spk.sm{width:46px;height:46px;background:var(--indigo);box-shadow:none}
+.spk.sm.play::after{border-color:var(--indigo)}
+.spk.sm svg{width:22px;height:22px}
+.pic{border-radius:22px;overflow:hidden;box-shadow:inset 0 0 0 1px #1f2a6314}
+.pic svg{display:block;width:100%;height:auto}
+.mean{display:grid;gap:4px}
+.mean i{font-style:normal;font-size:13px;font-weight:700;color:var(--red);display:flex;align-items:center;gap:8px}
+.mean i::after{content:"";flex:1;height:1px;background:var(--line)}
+.mean div{font-size:clamp(26px,6.5vw,34px);font-weight:800;line-height:1.15}
+.ex{background:var(--soft);border-radius:20px;padding:18px 18px 18px 20px;display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);position:relative}
+.ex::before{content:"例";position:absolute;top:-12px;left:18px;font-family:var(--jp);font-weight:900;font-size:13px;background:var(--indigo);color:#fff;border-radius:8px;padding:1px 9px}
+.ex div{flex:1}
+.ex .jp{font-family:var(--jp);font-size:22px;font-weight:700;line-height:2.1}
+.ex .jp em{white-space:nowrap;font-style:normal;color:var(--red);border-bottom:2px solid #e2412f66}
+.ex rt{font-size:11px;font-weight:500;color:var(--mute)}
+.ex .vi{margin-top:2px;color:var(--mute)}
+.track{align-items:flex-start}
+.nav{display:flex;align-items:center;justify-content:center;gap:14px;padding:10px 14px;position:sticky;bottom:10px;width:max-content;max-width:calc(100% - 20px);margin:0 auto;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(6px);border-radius:99px;box-shadow:0 8px 24px -10px #1f2a6366;z-index:4}
+.nb{min-height:48px;min-width:110px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-weight:700;padding:0 20px}
+.nb:hover{border-color:var(--red);color:var(--red)}
+.nb:disabled{opacity:.4;pointer-events:none}
+.count{font-weight:800;font-size:18px;min-width:76px;text-align:center}
+.count small{color:var(--mute);font-weight:600}
+/* game */
+.panel{max-width:920px;margin:0 auto;background:var(--card);border-radius:28px;box-shadow:0 24px 60px -24px #1f2a6366;padding:18px;position:relative}
+.stat{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:2px 4px 14px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.stat h2{margin:0;font-size:20px;font-weight:800}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{border-radius:99px;padding:4px 12px;font-weight:700;font-size:14px;background:var(--soft);border:1px solid var(--line)}
+.pill.g{color:var(--ok)}.pill.r{color:var(--red)}
+.board{position:relative;display:grid;grid-template-columns:minmax(0,.8fr) minmax(36px,.35fr) minmax(0,1.25fr);align-items:start}
+.col{display:grid;gap:10px;position:relative;z-index:2}
+.lines{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:visible}
+.it{position:relative;border:2px solid var(--line);background:var(--soft);border-radius:16px;text-align:left;user-select:none;-webkit-user-select:none;transition:transform .15s,border-color .15s,background .15s}
+.it:hover{border-color:#8f9bd0}
+.it .dot{position:absolute;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--card);border:3px solid #8f9bd0}
+.L .dot{right:-9px}.R .dot{left:-9px}
+.L .it{min-height:74px;padding:8px 14px;display:flex;flex-direction:column;justify-content:center}
+.it .k{font-family:var(--jp);font-size:12px;color:var(--mute)}
+.it .w{font-family:var(--jp);font-weight:900;font-size:clamp(17px,3.4vw,25px);line-height:1.15;overflow-wrap:anywhere}
+.R .it{display:flex;align-items:center;gap:10px;padding:6px 12px 6px 6px;min-height:74px}
+.R .it.np{padding-left:18px}
+.R .it svg{flex:none;width:clamp(64px,15vw,104px);height:auto;border-radius:10px;display:block}
+.R .it span{font-weight:700;font-size:clamp(14px,2.4vw,17px);line-height:1.25}
+.it.sel{border-color:var(--indigo);background:light-dark(#e7ebff,#26306a);transform:scale(1.02)}
+.it.sel .dot{background:var(--indigo);border-color:var(--indigo)}
+.it.ok{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--card));cursor:default}
+.it.ok .dot{background:var(--c);border-color:var(--c)}
+.it.bad{border-color:var(--red);animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.tip{text-align:center;color:var(--mute);font-size:14px;margin:14px 0 0}
+.done{position:absolute;inset:0;border-radius:28px;background:color-mix(in srgb,var(--card) 90%,transparent);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;z-index:5;text-align:center;padding:20px}
+.done.show{display:flex}
+.done h3{font-size:clamp(30px,6vw,44px);margin:0;font-weight:800}
+.stars{font-size:54px;letter-spacing:6px;color:#f7c948;line-height:1.2}
+.stars i{font-style:normal;color:var(--line)}
+.done p{color:var(--mute);margin:6px 0 18px}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.b{min-height:48px;border-radius:99px;padding:0 22px;font-weight:700;border:2px solid var(--line);background:var(--card)}
+.b.main{background:var(--red);border-color:var(--red);color:#fff}
+.meme{position:fixed;inset:0;z-index:20;background:#0d112699;display:none;align-items:center;justify-content:center;padding:16px}
+.meme.show{display:flex}
+.mbox{background:var(--card);border-radius:28px;max-width:380px;width:100%;overflow:hidden;box-shadow:0 30px 80px #0008;animation:pop .45s cubic-bezier(.2,1.6,.4,1);text-align:center}
+@keyframes pop{from{transform:scale(.4) rotate(-8deg);opacity:0}to{transform:none;opacity:1}}
+.mbox svg{display:block;width:100%;height:auto;animation:wob 1.2s ease-in-out infinite alternate}
+@keyframes wob{from{transform:rotate(-1.5deg) scale(1.02)}to{transform:rotate(1.5deg) scale(1.02)}}
+.mbody{padding:16px 20px 20px}
+.mjp{font-family:var(--jp);font-weight:900;font-size:30px;color:var(--red);line-height:1.2}
+.mvi{font-weight:800;font-size:19px;margin-top:4px}
+.mhint{color:var(--mute);margin:10px 0 16px;font-size:15px}
+.mhint b{font-family:var(--jp);color:var(--ink)}
+@media(max-width:520px){.panel{padding:12px;border-radius:22px}.board{grid-template-columns:minmax(0,1fr) 26px minmax(0,1.25fr)}.L .it{padding:8px 10px}.R .it{gap:6px;padding:5px 6px 5px 5px}.R .it.np{padding-left:14px}.card{padding:20px;gap:18px}}
+</style>
+<main id="view"><div class="msg">Đang tải…</div></main>
+<div class="meme" id="meme" role="dialog" aria-modal="true" aria-labelledby="mjp"><div class="mbox" id="mbox"></div></div>
+<script src="data.js"></script>
+
+<script>
+{
+const AV={"26": 48, "27": 53, "28": 48, "29": 49, "30": 46, "31": 34, "32": 54, "33": 40, "34": 49, "35": 39, "36": 35, "37": 43, "38": 47, "39": 47, "40": 53, "41": 52, "42": 42, "43": 25, "44": 35, "45": 26, "46": 23, "47": 29, "48": 28, "49": 24, "50": 31},MM=[{"jp": "ちがいます！", "vi": "Ơ kìa… mèo cũng phải sốc!", "svg": "<svg viewBox=\"0 0 300 200\"><rect width=\"300\" height=\"200\" fill=\"#ffe9a8\"/><path d=\"M150 100L320 100\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L297 185\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L235 247\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L150 270\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L65 247\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L3 185\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L-20 100\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L3 15\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L65 -47\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L150 -70\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L235 -47\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M150 100L297 15\" stroke=\"#ffd96b\" stroke-width=\"22\"/><path d=\"M88 70l-8-52 46 30zM212 70l8-52-46 30z\" fill=\"#f2a33a\"/><path d=\"M92 56l-4-24 20 14zM208 56l4-24-20 14z\" fill=\"#ffb3a8\"/><ellipse cx=\"150\" cy=\"112\" rx=\"78\" ry=\"70\" fill=\"#f2a33a\"/><path d=\"M120 62q10-8 20 0M160 62q10-8 20 0\" stroke=\"#d9791a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"104\" r=\"17\" fill=\"#fff\" stroke=\"#2d2a35\" stroke-width=\"3\"/><circle cx=\"120\" cy=\"104\" r=\"4\" fill=\"#2d2a35\"/><circle cx=\"180\" cy=\"104\" r=\"17\" fill=\"#fff\" stroke=\"#2d2a35\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"104\" r=\"4\" fill=\"#2d2a35\"/><path d=\"M144 130l6 6 6-6z\" fill=\"#e2412f\"/><ellipse cx=\"150\" cy=\"156\" rx=\"11\" ry=\"15\" fill=\"#5a1c14\"/><path d=\"M90 140l-40-6M90 150l-42 8M210 140l40-6M210 150l42 8\" stroke=\"#2d2a35\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M226 64q10 14 0 20q-10-6 0-20z\" fill=\"#7ab6ff\"/><text x=\"40\" y=\"50\" font-size=\"40\" font-weight=\"900\" fill=\"#e2412f\" text-anchor=\"middle\" font-family=\"Zen Maru Gothic,'Noto Sans CJK JP',sans-serif\">!!<\/text><text x=\"262\" y=\"190\" font-size=\"30\" font-weight=\"900\" fill=\"#e2412f\" text-anchor=\"middle\" font-family=\"Zen Maru Gothic,'Noto Sans CJK JP',sans-serif\">!?<\/text><\/svg>"}, {"jp": "あ～あ…", "vi": "Ôi trời ơi… tự vỗ trán luôn!", "svg": "<svg viewBox=\"0 0 300 200\"><rect width=\"300\" height=\"200\" fill=\"#dfe9ff\"/><rect y=\"170\" width=\"300\" height=\"30\" fill=\"#c5d4f5\"/><path d=\"M90 200c0-60 20-86 60-86s60 26 60 86z\" fill=\"#2f6fd0\"/><circle cx=\"150\" cy=\"82\" r=\"46\" fill=\"#f4c9a0\"/><path d=\"M104 76c0-36 22-52 46-52s48 16 48 50c-14-14-34-18-52-10-16 6-28 10-42 12z\" fill=\"#2d2a35\"/><path d=\"M170 140q30-10 18-56\" fill=\"none\" stroke=\"#2f6fd0\" stroke-width=\"20\" stroke-linecap=\"round\"/><ellipse cx=\"160\" cy=\"80\" rx=\"34\" ry=\"22\" fill=\"#f4c9a0\" stroke=\"#d9a47c\" stroke-width=\"3\" transform=\"rotate(-12 160 80)\"/><path d=\"M132 72l-4 18M144 68l-3 22M156 66l-2 24M168 66v22\" stroke=\"#d9a47c\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M136 112q8-6 16 0t16 0\" fill=\"none\" stroke=\"#2d2a35\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M104 30q-6 9 0 13q6-4 0-13zM206 40q-6 9 0 13q6-4 0-13z\" fill=\"#7ab6ff\"/><text x=\"250\" y=\"60\" font-size=\"22\" font-weight=\"900\" fill=\"#3c4a9a\" text-anchor=\"middle\" font-family=\"Zen Maru Gothic,'Noto Sans CJK JP',sans-serif\">ハァ…<\/text><\/svg>"}, {"jp": "ざんねん！", "vi": "Cơm nắm khóc mất rồi… nối lại đi!", "svg": "<svg viewBox=\"0 0 300 200\"><rect width=\"300\" height=\"200\" fill=\"#ffe3e0\"/><path d=\"M150 22c12 0 92 120 92 140a14 14 0 0 1-14 14H72a14 14 0 0 1-14-14c0-20 80-140 92-140z\" fill=\"#fff\" stroke=\"#e6d6d0\" stroke-width=\"3\"/><rect x=\"104\" y=\"120\" width=\"92\" height=\"56\" rx=\"6\" fill=\"#1f3b2d\"/><path d=\"M122 92q10 8 20 0M158 92q10 8 20 0\" stroke=\"#2d2a35\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M126 98q-6 40-16 78h14q4-40 8-78zM174 98q6 40 16 78h-14q-4-40-8-78z\" fill=\"#7ab6ff\" opacity=\".85\"/><path d=\"M138 112q12-12 24 0\" fill=\"none\" stroke=\"#2d2a35\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"114\" cy=\"104\" rx=\"9\" ry=\"5\" fill=\"#ffb3a8\"/><ellipse cx=\"186\" cy=\"104\" rx=\"9\" ry=\"5\" fill=\"#ffb3a8\"/><text x=\"52\" y=\"60\" font-size=\"22\" font-weight=\"900\" fill=\"#e2412f\" text-anchor=\"middle\" font-family=\"Zen Maru Gothic,'Noto Sans CJK JP',sans-serif\">えーん<\/text><\/svg>"}, {"jp": "七転び八起き！", "vi": "Ngã 7 lần, đứng dậy 8 lần. Thử lại nào!", "svg": "<svg viewBox=\"0 0 300 200\"><rect width=\"300\" height=\"200\" fill=\"#fff3e6\"/><rect y=\"168\" width=\"300\" height=\"32\" fill=\"#f3dcc0\"/><path d=\"M40 70q20-10 30 4M30 100q20-10 30 4M44 130q20-10 30 4\" fill=\"none\" stroke=\"#f2a33a\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"rotate(-24 160 110)\"><ellipse cx=\"160\" cy=\"110\" rx=\"70\" ry=\"74\" fill=\"#e2412f\"/><ellipse cx=\"160\" cy=\"92\" rx=\"44\" ry=\"38\" fill=\"#fbe7d4\"/><path d=\"M132 76q8-8 16 0M172 76q8-8 16 0\" stroke=\"#2d2a35\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"92\" r=\"9\" fill=\"#fff\" stroke=\"#2d2a35\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"92\" r=\"9\" fill=\"#2d2a35\"/><path d=\"M150 114q10 6 20 0\" fill=\"none\" stroke=\"#2d2a35\" stroke-width=\"3\"/><path d=\"M120 150q40 20 80 0\" fill=\"none\" stroke=\"#f7c948\" stroke-width=\"6\"/><\/g><path d=\"M232 40l10 10M248 30l4 14M222 58l14 4\" stroke=\"#2d2a35\" stroke-width=\"3\" stroke-linecap=\"round\"/><\/svg>"}, {"jp": "もう一度！", "vi": "Cú mèo chóng mặt luôn rồi nè!", "svg": "<svg viewBox=\"0 0 300 200\"><rect width=\"300\" height=\"200\" fill=\"#e8f6ee\"/><path d=\"M60 186h180\" stroke=\"#8a4a14\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M150 30c50 0 74 40 74 84s-30 70-74 70-74-26-74-70 24-84 74-84z\" fill=\"#9a6b45\"/><path d=\"M100 40l-6-24 24 14zM200 40l6-24-24 14z\" fill=\"#9a6b45\"/><ellipse cx=\"150\" cy=\"140\" rx=\"44\" ry=\"40\" fill=\"#e8cfae\"/><circle cx=\"120\" cy=\"88\" r=\"26\" fill=\"#fff\"/><circle cx=\"180\" cy=\"88\" r=\"26\" fill=\"#fff\"/><path d=\"M120 88m-2 0a2 2 0 1 1 4 0a5 5 0 1 1-10 0a8 8 0 1 1 16 0a11 11 0 1 1-22 0\" fill=\"none\" stroke=\"#2d2a35\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M180 88m-2 0a2 2 0 1 1 4 0a5 5 0 1 1-10 0a8 8 0 1 1 16 0a11 11 0 1 1-22 0\" fill=\"none\" stroke=\"#2d2a35\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M142 108l8 12 8-12z\" fill=\"#f2a33a\"/><text x=\"60\" y=\"70\" font-size=\"34\" font-weight=\"900\" fill=\"#2f6fd0\" text-anchor=\"middle\" font-family=\"Zen Maru Gothic,'Noto Sans CJK JP',sans-serif\">？<\/text><text x=\"250\" y=\"60\" font-size=\"28\" font-weight=\"900\" fill=\"#e2412f\" text-anchor=\"middle\" font-family=\"Zen Maru Gothic,'Noto Sans CJK JP',sans-serif\">？<\/text><text x=\"240\" y=\"120\" font-size=\"22\" font-weight=\"900\" fill=\"#8250c8\" text-anchor=\"middle\" font-family=\"Zen Maru Gothic,'Noto Sans CJK JP',sans-serif\">？<\/text><path d=\"M110 20q40-22 80 0\" fill=\"none\" stroke=\"#f7c948\" stroke-width=\"4\" stroke-dasharray=\"2 10\" stroke-linecap=\"round\"/><\/svg>"}, {"jp": "どっち？", "vi": "Đổ mồ hôi hột luôn… chọn lại kỹ nha!", "svg": "<svg viewBox=\"0 0 300 200\"><rect width=\"300\" height=\"200\" fill=\"#f1ecff\"/><rect x=\"40\" y=\"26\" width=\"90\" height=\"44\" rx=\"22\" fill=\"#e2412f\"/><rect x=\"170\" y=\"26\" width=\"90\" height=\"44\" rx=\"22\" fill=\"#2f6fd0\"/><text x=\"85\" y=\"56\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\" text-anchor=\"middle\" font-family=\"Zen Maru Gothic,'Noto Sans CJK JP',sans-serif\">A<\/text><text x=\"215\" y=\"56\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\" text-anchor=\"middle\" font-family=\"Zen Maru Gothic,'Noto Sans CJK JP',sans-serif\">B<\/text><path d=\"M90 200c0-50 20-72 60-72s60 22 60 72z\" fill=\"#1f9d63\"/><circle cx=\"150\" cy=\"118\" r=\"40\" fill=\"#f4c9a0\"/><path d=\"M110 112c0-30 18-44 40-44s42 14 42 42c-12-12-30-14-46-8-14 6-24 8-36 10z\" fill=\"#2d2a35\"/><circle cx=\"136\" cy=\"122\" r=\"4\" fill=\"#2d2a35\"/><circle cx=\"164\" cy=\"122\" r=\"4\" fill=\"#2d2a35\"/><path d=\"M140 140q10-6 20 0\" fill=\"none\" stroke=\"#2d2a35\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M106 104q7 10 0 15q-7-5 0-15z\" fill=\"#7ab6ff\"/><path d=\"M196 100q7 10 0 15q-7-5 0-15z\" fill=\"#7ab6ff\"/><path d=\"M116 136q7 10 0 15q-7-5 0-15z\" fill=\"#7ab6ff\"/><path d=\"M190 134q7 10 0 15q-7-5 0-15z\" fill=\"#7ab6ff\"/><path d=\"M100 80q7 10 0 15q-7-5 0-15z\" fill=\"#7ab6ff\"/><path d=\"M204 76q7 10 0 15q-7-5 0-15z\" fill=\"#7ab6ff\"/><\/svg>"}];
+const $=id=>document.getElementById(id);
+const view=$('view'),sub=$('sub'),lessons=$('lessons');
+const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cache={};let st={n:null,mode:'card'},W=[];
+const first=+Object.keys(AV).find(k=>k!=='26')||26;
+lessons.innerHTML=Array.from({length:25},(_,i)=>i+26).map(n=>`<button data-n="${n}" ${AV[n]?'':'disabled title="Sắp có"'}>Bài ${n}</button>`).join('');
+lessons.onclick=e=>{const b=e.target.closest('button');if(b&&!b.disabled)location.hash='b'+b.dataset.n+(st.mode==='game'?'-game':'')};
+$('mCard').onclick=()=>{location.hash='b'+st.n};$('mGame').onclick=()=>{location.hash='b'+st.n+'-game'};
+function center(row,el){if(el)row.scrollTo({left:el.offsetLeft-row.clientWidth/2+el.offsetWidth/2,behavior:'smooth'})}
+let ac;const say=(t,b)=>{try{speechSynthesis.cancel();document.querySelectorAll('.play').forEach(x=>x.classList.remove('play'));const u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=.82;if(b){b.classList.add('play');u.onend=u.onerror=()=>b.classList.remove('play')}speechSynthesis.speak(u)}catch(e){b&&b.classList.remove('play')}};
+const kn=w=>w.kana.replace(/～/g,'');
+async function route(){
+  const m=location.hash.match(/^#b(\d+)(-game)?$/);let n=m?+m[1]:first;if(!AV[n])n=first;
+  st={n,mode:m&&m[2]?'game':'card'};
+  $('mCard').classList.toggle('on',st.mode==='card');$('mGame').classList.toggle('on',st.mode==='game');
+  [...lessons.children].forEach(b=>b.classList.toggle('on',+b.dataset.n===n));center(lessons,lessons.querySelector('.on'));
+  $('h1').textContent=`Từ vựng bài ${n}`;
+  if(!cache[n]&&window.MINNA_DATA&&MINNA_DATA[n])cache[n]=MINNA_DATA[n];
+  if(!cache[n]){view.innerHTML='<div class="msg">Đang tải từ vựng…</div>';try{cache[n]=await (await fetch(`data/${n}.json`)).json()}catch(e){view.innerHTML='<div class="msg">Không tải được bài này. Hãy thử tải lại trang.</div>';return}}
+  if(st.n!==n)return;W=cache[n];
+  st.mode==='game'?game():cards();
+}
+addEventListener('hashchange',route);
+
+/* ---------- cards ---------- */
+let cur=0,track;
+function cards(){
+  sub.innerHTML=W.map((w,i)=>`<button class="wc" data-i="${i}">${esc(w.kj||w.kana)}</button>`).join('');
+  view.innerHTML=`<div class="track" id="track">${W.map((w,i)=>{const big=w.kj||w.kana;const hv=w.hv?(w.hv.startsWith('Gốc')?`<span class="hv en"><span>Gốc</span><b>${esc(w.hv.replace(/^Gốc:\s*/,''))}</b></span>`:`<span class="hv"><span>Hán Việt</span><b>${esc(w.hv)}</b></span>`):'';
+    return `<div class="slide"><article class="card"><div class="top"><div class="word"><div class="kana">${w.kj?esc(w.kana):'&nbsp;'}</div><div class="kanji${big.length>5?' long':''}">${esc(big)}</div>${hv}${w.c?`<span class="col">${esc(w.c)}</span>`:''}</div><button class="spk" data-say="${esc(kn(w))}" aria-label="Phát âm">${SPK}</button></div>
+    ${w.s?`<div class="pic" role="img" aria-label="Minh họa: ${esc(w.m)}">${w.s}</div>`:''}
+    <div class="mean"><i>Nghĩa</i><div>${esc(w.m)}</div></div>
+    ${w.ex?`<div class="ex"><div><div class="jp">${w.ex}</div><div class="vi">${esc(w.vi)}</div></div><button class="spk sm" data-say="${esc(w.say)}" aria-label="Phát âm câu ví dụ">${SPK}</button></div>`:''}</article></div>`}).join('')}</div>
+    <div class="nav"><button class="nb" id="prev">‹ Trước</button><span class="count" id="count"></span><button class="nb" id="next">Sau ›</button></div>`;
+  track=$('track');cur=-1;mark(0);
+  let t;track.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>mark(Math.round(track.scrollLeft/track.clientWidth)),60)});
+  $('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+  track.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say,b)});
+}
+function mark(i){if(i===cur)return;cur=i;[...sub.children].forEach((c,j)=>c.classList.toggle('on',j===i));center(sub,sub.children[i]);
+  $('count').innerHTML=(i+1)+' <small>/ '+W.length+'</small>';$('prev').disabled=i===0;$('next').disabled=i===W.length-1;try{speechSynthesis.cancel()}catch(e){}}
+function go(i){i=Math.max(0,Math.min(W.length-1,i));track.scrollTo({left:i*track.clientWidth,behavior:'smooth'});mark(i)}
+sub.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.i!=null)go(+b.dataset.i);else if(b.dataset.f!=null)loadF(+b.dataset.f)});
+document.addEventListener('keydown',e=>{if($('meme').classList.contains('show')){if(e.key==='Escape')hideMeme();return}
+  if(st.mode!=='card'||!track)return;if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}else if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+addEventListener('resize',()=>{if(st.mode==='card'&&track)track.scrollTo({left:cur*track.clientWidth})});
+
+/* ---------- game ---------- */
+const COL=['#e2412f','#2f6fd0','#1f9d63','#d9791a','#8250c8','#c8366f','#0e8587'];
+let F=[],fi=0,matched=[],bad=0,sel=null,drag=null,best={},board,L,R,lines,ro;
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function game(){
+  const ws=W.map((w,i)=>({...w,id:i}));F=[];
+  const nF=Math.ceil(ws.length/7),size=Math.ceil(ws.length/nF);
+  for(let i=0;i<ws.length;i+=size)F.push(ws.slice(i,i+size));
+  best={};
+  view.innerHTML=`<div style="padding:0 12px"><div class="panel"><div class="stat"><h2 id="title"></h2><div class="pills"><span class="pill g" id="pOk"></span><span class="pill r" id="pBad"></span><button class="pill" id="reset">Chơi lại</button></div></div>
+  <div class="board" id="board"><svg class="lines" id="lines"></svg><div class="col L" id="colL"></div><div></div><div class="col R" id="colR"></div></div>
+  <p class="tip">Bấm một từ, rồi bấm nghĩa đúng của nó. Trên máy tính có thể kéo chuột để nối.</p><div class="done" id="done"></div></div></div>`;
+  board=$('board');L=$('colL');R=$('colR');lines=$('lines');
+  if(ro)ro.disconnect();ro=new ResizeObserver(()=>draw());ro.observe(board);
+  $('reset').onclick=()=>loadF(fi);
+  board.addEventListener('pointerdown',e=>{const el=e.target.closest('.it');if(!el||e.pointerType!=='mouse')return;e.preventDefault();pick(el);if(sel===el)drag={el,moved:false}});
+  board.addEventListener('click',e=>{const el=e.target.closest('.it');if(!el)return;if(lastMouse&&e.detail>0)return;pick(el)});
+  loadF(0);
+}
+function tabs(){sub.innerHTML=F.map((f,i)=>`<button data-f="${i}" class="${i===fi?'on':''}${best[i]!=null?' fin':''}">Frame ${i+1}</button>`).join('');center(sub,sub.children[fi])}
+function loadF(i){fi=i;matched=[];bad=0;sel=null;$('done').classList.remove('show');
+  const f=F[i];let l=shuffle(f),r=shuffle(f);if(f.length>1)while(r.every((x,j)=>x===l[j]))r=shuffle(f);
+  L.innerHTML=l.map(w=>`<button class="it" data-id="${w.id}" data-s="L">${w.kj?`<span class="k">${esc(w.kana)}</span>`:''}<span class="w">${esc(w.kj||w.kana)}</span><span class="dot"></span></button>`).join('');
+  R.innerHTML=r.map(w=>`<button class="it${w.s?'':' np'}" data-id="${w.id}" data-s="R">${w.s||''}<span>${esc(w.m)}</span><span class="dot"></span></button>`).join('');
+  $('title').textContent=`Frame ${i+1} / ${F.length}`;stat();tabs();draw()}
+function stat(){$('pOk').textContent=`Đúng ${matched.length}/${F[fi].length}`;$('pBad').textContent=`Sai ${bad}`}
+function pt(el){const b=board.getBoundingClientRect(),d=el.querySelector('.dot').getBoundingClientRect();return[d.left+d.width/2-b.left,d.top+d.height/2-b.top]}
+function path(a,b,c,w,dash){const mx=(a[0]+b[0])/2;return `<path d="M${a[0]} ${a[1]}C${mx} ${a[1]} ${mx} ${b[1]} ${b[0]} ${b[1]}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"${dash?' stroke-dasharray="2 9"':''}/>`}
+function draw(tmp){if(!board||!board.isConnected)return;let s='';for(const m of matched){const a=L.querySelector(`[data-id="${m.id}"]`),b=R.querySelector(`[data-id="${m.id}"]`);if(a&&b)s+=path(pt(a),pt(b),m.c,5)}if(tmp)s+=path(tmp[0],tmp[1],'#1f2a63',4,true);lines.innerHTML=s}
+function pick(el){if(!el||el.classList.contains('ok'))return;
+  if(sel&&sel!==el&&sel.dataset.s!==el.dataset.s){tryMatch(sel,el);return}
+  if(sel)sel.classList.remove('sel');if(sel===el){sel=null;return}
+  sel=el;el.classList.add('sel');if(el.dataset.s==='L')say(kn(W[+el.dataset.id]))}
+function tryMatch(a,b){const l=a.dataset.s==='L'?a:b,r=l===a?b:a;a.classList.remove('sel');b.classList.remove('sel');sel=null;
+  if(l.dataset.id===r.dataset.id){const c=COL[matched.length%COL.length];matched.push({id:l.dataset.id,c});for(const x of[l,r]){x.classList.add('ok');x.style.setProperty('--c',c)}
+    say(kn(W[+l.dataset.id]));stat();draw();if(matched.length===F[fi].length)setTimeout(finish,700)}
+  else{bad++;stat();for(const x of[l,r]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}setTimeout(()=>{l.classList.remove('bad');r.classList.remove('bad')},450);setTimeout(()=>showMeme(l,r),380)}}
+function finish(){const s=bad===0?3:bad<=2?2:1;best[fi]=Math.max(best[fi]||0,s);tabs();
+  const last=fi===F.length-1,all=Object.keys(best).length===F.length,total=Object.values(best).reduce((a,b)=>a+b,0);
+  const d=$('done');d.innerHTML=`<div><div class="stars">${'★'.repeat(s)}<i>${'★'.repeat(3-s)}</i></div><h3>${s===3?'Tuyệt vời!':s===2?'Rất tốt!':'Hoàn thành!'}</h3>
+  <p>Frame ${fi+1}: nối đúng ${F[fi].length} từ, sai ${bad} lần.${all?`<br>Tổng cộng ${total}/${F.length*3} sao cho cả bài ${st.n}.`:''}</p>
+  <div class="btns"><button class="b" id="again">Chơi lại frame</button>${last?(all?'':'<button class="b main" id="nextF">Frame chưa chơi</button>'):'<button class="b main" id="nextF">Frame tiếp ›</button>'}</div></div>`;
+  d.classList.add('show');$('again').onclick=()=>loadF(fi);
+  const n=$('nextF');if(n){n.onclick=()=>{const t=last?F.findIndex((f,i)=>best[i]==null):fi+1;loadF(t<0?0:t);scrollTo({top:0,behavior:'smooth'})};n.focus()}}
+let lastMouse=false;
+document.addEventListener('pointerdown',e=>{lastMouse=e.pointerType==='mouse'},true);
+document.addEventListener('pointermove',e=>{if(!drag)return;drag.moved=true;const b=board.getBoundingClientRect();draw([pt(drag.el),[e.clientX-b.left,e.clientY-b.top]])});
+document.addEventListener('pointerup',e=>{if(!drag)return;const d=drag;drag=null;draw();if(!d.moved)return;const t=document.elementFromPoint(e.clientX,e.clientY)?.closest('.it');if(t&&t!==d.el&&board.contains(t))pick(t)});
+let lastM=-1;const meme=$('meme');
+function boing(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type='sawtooth';o.frequency.setValueAtTime(420,t);o.frequency.exponentialRampToValueAtTime(110,t+.55);g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.001,t+.6);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.62)}catch(e){}}
+function showMeme(l,r){let k;do{k=Math.floor(Math.random()*MM.length)}while(k===lastM&&MM.length>1);lastM=k;const m=MM[k],w=W[+l.dataset.id],rr=W[+r.dataset.id];
+  $('mbox').innerHTML=`${m.svg}<div class="mbody"><div class="mjp" id="mjp">${m.jp}</div><div class="mvi">${m.vi}</div><div class="mhint"><b>${esc(w.kj||w.kana)}</b> không có nghĩa là “${esc(rr.m)}”.</div><button class="b main" id="mclose">Chọn lại</button></div>`;
+  meme.classList.add('show');boing();$('mclose').focus();$('mclose').onclick=hideMeme}
+function hideMeme(){meme.classList.remove('show')}
+meme.addEventListener('click',e=>{if(e.target===meme)hideMeme()});
+route();
+}
+</script>
+</body>
+</html>
